@@ -66,9 +66,10 @@ GRID4EARTH examples:
 
 MIT (code) / CC-BY-4.0 (content). See [LICENSE](LICENSE).
 
-## Funding
+## Acknowledgments
 
-![Funded by OSCARS / the European Union](docs/images/funded-by-oscars-eu.png)
-
-Funded by the European Union under the OSCARS project (Horizon Europe Research
-and Innovation programme, grant agreement No. 101129751).
+This example is part of **[GRID4EARTH](https://grid4earth.eu)**, which builds an
+open-source HEALPix stack for Earth data within the ESA Digital Twin Earth (DTE)
+Framework. It uses [`healpix-geo`](https://github.com/GRID4EARTH/healpix-geo) and
+[`healpix-analyse`](https://github.com/GRID4EARTH/healpix-analyse), and rests on
+the HEALPix framework of Górski et al. (2005).
