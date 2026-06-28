@@ -1,18 +1,35 @@
 cff-version: 1.2.0
 message: "If you use this example, please cite it as below."
 title: "Angular power spectrum of a Sentinel-2 scene on equal-area HEALPix (healpix-geo + healpix-analyse)"
+type: software
 authors:
   - family-names: Fouilloux
     given-names: Anne
     orcid: "https://orcid.org/0000-0002-1784-2920"
-    affiliation: "Lifewatch ERIC"
+    affiliation: "LifeWatch ERIC"
 version: 0.1.0
 date-released: "2026-06-28"
 repository-code: "https://github.com/annefou/healpix-analyse-s2-powerspectrum"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21000097"
+    description: "Concept DOI (always resolves to the latest version)"
 license: MIT
 keywords:
   - HEALPix
   - discrete global grid system
+  - equal-area grid
   - Sentinel-2
   - power spectrum
   - Earth observation
+references:
+  - type: article
+    title: "HEALPix: A Framework for High-Resolution Discretization and Fast Analysis of Data Distributed on the Sphere"
+    authors:
+      - family-names: Górski
+        given-names: Krzysztof M.
+    journal: "The Astrophysical Journal"
+    volume: 622
+    pages: 759
+    year: 2005
+    doi: "10.1086/427976"

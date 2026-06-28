@@ -1,0 +1,61 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Angular power spectrum of a Sentinel-2 scene on equal-area HEALPix",
+  "description": "A worked GRID4EARTH example: place a Sentinel-2 L2A scene on an equal-area HEALPix grid on the WGS84 ellipsoid with healpix-geo, then compute its isotropic angular power spectrum with the differentiable (PyTorch) healpix-analyse toolkit. Demonstrates that an equal-area grid removes the latitude-dependent area bias a lon/lat grid introduces into the spectrum.",
+  "codeRepository": "https://github.com/annefou/healpix-analyse-s2-powerspectrum",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "version": "0.1.0",
+  "dateCreated": "2026-06-28",
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Python",
+    "version": "3.12"
+  },
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Anne",
+      "familyName": "Fouilloux",
+      "@id": "https://orcid.org/0000-0002-1784-2920",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "LifeWatch ERIC"
+      }
+    }
+  ],
+  "isPartOf": {
+    "@type": "Project",
+    "name": "GRID4EARTH",
+    "url": "https://grid4earth.eu"
+  },
+  "softwareRequirements": [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "rasterio",
+    "pyproj",
+    "healpix-geo",
+    "healpix-analyse",
+    "cdshealpix",
+    "torch"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "HEALPix: A Framework for High-Resolution Discretization and Fast Analysis of Data Distributed on the Sphere",
+    "author": "Krzysztof M. Gorski et al.",
+    "datePublished": "2005",
+    "@id": "https://doi.org/10.1086/427976"
+  },
+  "keywords": [
+    "HEALPix",
+    "equal-area grid",
+    "WGS84",
+    "power spectrum",
+    "Sentinel-2",
+    "Earth observation",
+    "healpix-geo",
+    "healpix-analyse",
+    "GRID4EARTH"
+  ]
+}
