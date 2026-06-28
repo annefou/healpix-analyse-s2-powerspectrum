@@ -1,0 +1,106 @@
+{
+  "@context": "https://w3id.org/ro/crate/1.2/context",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "ro-crate-metadata.json",
+      "conformsTo": [
+        { "@id": "https://w3id.org/ro/crate/1.2" },
+        { "@id": "https://w3id.org/ro/wfrun/process/0.5" },
+        { "@id": "https://w3id.org/workflowhub/workflow-ro-crate/1.0" }
+      ],
+      "about": { "@id": "./" }
+    },
+    {
+      "@id": "./",
+      "@type": ["Dataset", "ResearchObject"],
+      "name": "Angular power spectrum of a Sentinel-2 scene on equal-area HEALPix",
+      "description": "Places a Sentinel-2 L2A scene on an equal-area HEALPix grid on the WGS84 ellipsoid with healpix-geo and computes its isotropic angular power spectrum with the differentiable healpix-analyse toolkit. Demonstrates that the equal-area grid removes the latitude-dependent area bias a lon/lat grid introduces into the spectrum.",
+      "license": { "@id": "https://spdx.org/licenses/MIT" },
+      "publisher": { "@id": "https://orcid.org/0000-0002-1784-2920" },
+      "author": [{ "@id": "https://orcid.org/0000-0002-1784-2920" }],
+      "mainEntity": { "@id": "Snakefile" },
+      "identifier": "https://doi.org/10.5281/zenodo.21000097",
+      "citation": [
+        { "@id": "https://doi.org/10.1086/427976" },
+        { "@id": "https://doi.org/10.5281/zenodo.21000098" }
+      ],
+      "mentions": [{ "@id": "#sentinel-2-l2a" }],
+      "hasPart": [
+        { "@id": "Snakefile" },
+        { "@id": "environment.yml" },
+        { "@id": "Dockerfile" },
+        { "@id": "notebooks/01_s2_powerspectrum.py" },
+        { "@id": "CITATION.cff" },
+        { "@id": "codemeta.json" }
+      ]
+    },
+    {
+      "@id": "https://orcid.org/0000-0002-1784-2920",
+      "@type": "Person",
+      "name": "Anne Fouilloux",
+      "affiliation": "LifeWatch ERIC"
+    },
+    {
+      "@id": "Snakefile",
+      "@type": ["File", "SoftwareSourceCode", "ComputationalWorkflow"],
+      "name": "Replication pipeline",
+      "description": "Snakemake workflow that runs the Sentinel-2 power-spectrum-on-equal-area-HEALPix notebook and writes results/.",
+      "programmingLanguage": { "@id": "https://w3id.org/workflowhub/workflow-ro-crate#snakemake" }
+    },
+    {
+      "@id": "https://w3id.org/workflowhub/workflow-ro-crate#snakemake",
+      "@type": "ComputerLanguage",
+      "name": "Snakemake",
+      "url": "https://snakemake.readthedocs.io/"
+    },
+    {
+      "@id": "notebooks/01_s2_powerspectrum.py",
+      "@type": ["File", "SoftwareSourceCode", "Notebook"],
+      "name": "Step 01 — Sentinel-2 power spectrum on equal-area HEALPix",
+      "programmingLanguage": "Python"
+    },
+    {
+      "@id": "environment.yml",
+      "@type": ["File", "ConfigurationFile"],
+      "name": "Conda environment specification",
+      "encodingFormat": "application/yaml"
+    },
+    {
+      "@id": "Dockerfile",
+      "@type": ["File", "ConfigurationFile"],
+      "name": "Container build specification",
+      "encodingFormat": "text/x-dockerfile"
+    },
+    {
+      "@id": "CITATION.cff",
+      "@type": ["File"],
+      "name": "Citation File Format metadata",
+      "encodingFormat": "application/yaml"
+    },
+    {
+      "@id": "codemeta.json",
+      "@type": ["File"],
+      "name": "CodeMeta-2.0 software metadata",
+      "encodingFormat": "application/ld+json"
+    },
+    {
+      "@id": "#sentinel-2-l2a",
+      "@type": "Dataset",
+      "name": "Sentinel-2 L2A scene S2A_22WEV_20190723 (tile T22WEV, 2019-07-23)",
+      "description": "Modified Copernicus Sentinel data 2019, via the Element 84 sentinel-s2-l2a-cogs public archive.",
+      "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/"
+    },
+    {
+      "@id": "https://doi.org/10.1086/427976",
+      "@type": "ScholarlyArticle",
+      "name": "HEALPix: A Framework for High-Resolution Discretization and Fast Analysis of Data Distributed on the Sphere (Gorski et al. 2005)",
+      "datePublished": "2005"
+    },
+    {
+      "@id": "https://doi.org/10.5281/zenodo.21000098",
+      "@type": "CreativeWork",
+      "name": "Archived v0.1.0 release of this research object"
+    }
+  ]
+}

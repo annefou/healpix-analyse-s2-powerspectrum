@@ -32,6 +32,7 @@
 
 # %%
 import json
+import os
 import numpy as np
 import matplotlib.pyplot as plt
 import rasterio
@@ -144,6 +145,9 @@ ax.set_ylabel("power")
 ax.set_title("Isotropic power spectrum of the Sentinel-2 scene on HEALPix")
 ax.grid(True, which="both", alpha=0.3)
 fig.tight_layout()
+# Persist the figure as a research-object output (Snakemake target).
+os.makedirs("results", exist_ok=True)
+fig.savefig("results/powerspectrum.png", dpi=150, bbox_inches="tight")
 plt.show()
 
 # %% [markdown]
@@ -159,7 +163,8 @@ plt.show()
 # differentiable, so this same pipeline drops straight into a learning loop.
 
 # %%
-# Headline numbers, for the record.
+# Headline numbers, for the record. Written to results/ as a research-object
+# output so the Snakemake workflow has a concrete, citable target.
 summary = {
     "scene": "S2A_22WEV_20190723",
     "band": "B04 (red, 10 m)",
@@ -170,4 +175,7 @@ summary = {
     "healpix_cells": int(cell_ids_2d.size),
     "spectrum_points": int(spectrum.size),
 }
+os.makedirs("results", exist_ok=True)
+with open("results/powerspectrum.json", "w") as fh:
+    json.dump(summary, fh, indent=2)
 print(json.dumps(summary, indent=2))

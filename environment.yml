@@ -1,0 +1,24 @@
+name: healpix-analyse-s2
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - matplotlib
+  - rasterio
+  - pyproj
+  - pytorch
+  - cpuonly
+  - jupytext
+  - jupyter
+  - nbclient
+  - ipykernel
+  - snakemake-minimal
+  - pip
+  - pip:
+      - cdshealpix
+      - healpix-geo
+      # GRID4EARTH differentiable HEALPix signal-analysis toolkit
+      - healpix-analyse @ git+https://github.com/GRID4EARTH/healpix-analyse.git
