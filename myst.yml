@@ -1,0 +1,23 @@
+version: 1
+project:
+  title: Sentinel-2 power spectrum on equal-area HEALPix
+  description: >-
+    A worked GRID4EARTH example — put a Sentinel-2 L2A scene on an equal-area
+    HEALPix grid with healpix-geo and compute its angular power spectrum with
+    healpix-analyse.
+  authors:
+    - name: Anne Fouilloux
+      orcid: https://orcid.org/0000-0002-1784-2920
+      affiliations:
+        - Lifewatch ERIC
+  github: https://github.com/annefou/healpix-analyse-s2-powerspectrum
+  license:
+    content: CC-BY-4.0
+    code: MIT
+  toc:
+    - file: index.md
+    - file: notebooks/01_s2_powerspectrum.ipynb
+site:
+  title: Sentinel-2 power spectrum on equal-area HEALPix
+  options:
+    favicon: favicon.png

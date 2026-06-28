@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this example, please cite it as below."
+title: "Angular power spectrum of a Sentinel-2 scene on equal-area HEALPix (healpix-geo + healpix-analyse)"
+authors:
+  - family-names: Fouilloux
+    given-names: Anne
+    orcid: "https://orcid.org/0000-0002-1784-2920"
+    affiliation: "Lifewatch ERIC"
+license: MIT
+keywords:
+  - HEALPix
+  - discrete global grid system
+  - Sentinel-2
+  - power spectrum
+  - Earth observation

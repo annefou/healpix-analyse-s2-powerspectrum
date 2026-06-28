@@ -1,0 +1,5 @@
+_build/
+notebooks/*.ipynb
+__pycache__/
+*.pyc
+data/

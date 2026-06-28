@@ -1,0 +1,11 @@
+# Single source of truth for the Python runtime (used by the Jupyter Book CI).
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy
+scipy
+matplotlib
+rasterio
+pyproj
+healpix-geo
+cdshealpix
+torch
+healpix-analyse @ git+https://github.com/GRID4EARTH/healpix-analyse.git
