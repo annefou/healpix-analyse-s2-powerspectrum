@@ -8,19 +8,12 @@ object. Update it as you publish each step on
 
 | Step | Template | URI | Published |
 |---|---|---|---|
-| 01 | PICO Research Question | _not yet published_ | |
-| 02 | AIDA Sentence | _not yet published_ | |
-| 03 | FORRT Claim (data quality) | _not yet published_ | |
-| 04 | FORRT Replication Study | _not yet published_ | |
-| 05 | FORRT Replication Outcome | _not yet published_ | |
-| 06 | CiTO Citation | _not yet published_ | |
-
-## Optional layers
-
-| Step | Template | URI | Published |
-|---|---|---|---|
-| 07 | Research Software (GRID4EARTH `healpix-analyse`) | _not yet published_ | |
-| 08 | Research Synthesis (not applicable) | _not applicable_ | |
+| 01 | PICO Research Question | https://w3id.org/sciencelive/np/RA3YO8FF5CbILzJU7-Gxf5C6VRxpkQDlA0cuEnVKtQziQ | |
+| 02 | AIDA Sentence | https://w3id.org/sciencelive/np/RA9SWUH4evnI3zQfnAmtLyM2CZHDr4Bkg5MKfRSTWErT0 | |
+| 03 | FORRT Claim (data quality) | https://w3id.org/sciencelive/np/RAQH-0xM29Hv1FG6bco_98x1tH4dEHf6yp5IevKtRmOko  | |
+| 04 | FORRT Replication Study | https://w3id.org/sciencelive/np/RALm0wEYfKg4NKqTwY33LsGKIR7UH0Ut2IgYvX8uEeJMM | |
+| 05 | FORRT Replication Outcome | https://w3id.org/sciencelive/np/RAW7XIpK-5SmVOoRoVPl-w_xjr9cqgM8xRRIKQ575RVXs | |
+| 06 | CiTO Citation | https://w3id.org/sciencelive/np/RAgu53IsEyWMVQB9kZL-RLwbZ0-zvtgvnWD4rSil2XpdQ | |
 
 ## Format
 
