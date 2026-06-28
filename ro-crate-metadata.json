@@ -23,7 +23,8 @@
       "identifier": "https://doi.org/10.5281/zenodo.21000097",
       "citation": [
         { "@id": "https://doi.org/10.1086/427976" },
-        { "@id": "https://doi.org/10.5281/zenodo.21000098" }
+        { "@id": "https://doi.org/10.5281/zenodo.21000098" },
+        { "@id": "https://w3id.org/sciencelive/np/RAW7XIpK-5SmVOoRoVPl-w_xjr9cqgM8xRRIKQ575RVXs" }
       ],
       "mentions": [{ "@id": "#sentinel-2-l2a" }],
       "hasPart": [
@@ -101,6 +102,12 @@
       "@id": "https://doi.org/10.5281/zenodo.21000098",
       "@type": "CreativeWork",
       "name": "Archived v0.1.0 release of this research object"
+    },
+    {
+      "@id": "https://w3id.org/sciencelive/np/RAW7XIpK-5SmVOoRoVPl-w_xjr9cqgM8xRRIKQ575RVXs",
+      "@type": "CreativeWork",
+      "name": "FORRT Replication Outcome — Validated, Moderate confidence",
+      "description": "Outcome nanopublication of the published FORRT chain for this research object (PICO -> AIDA -> Claim -> Study -> Outcome -> CiTO). See nanopubs/PUBLISHED.md."
     }
   ]
 }
